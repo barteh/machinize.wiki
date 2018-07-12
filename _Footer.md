@@ -1,0 +1,1 @@
+machinize javascript library part of barteh collection
